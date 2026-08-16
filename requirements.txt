@@ -1,3 +1,9 @@
 streamlit
 requests
 pandas
+folium
+streamlit-folium
+numpy
+scipy
+matplotlib
+global-land-mask
